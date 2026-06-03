@@ -27,14 +27,16 @@
 
 ## Как запустить
 
-```bash
+bash
 # Клонируй репозиторий
-git clone 
+```
+git clone https://github.com/surublarsvon/task-manager.git
+```
 cd task-manager
 
 # Запусти программу (нужен Python 3.8+)
 python task_manager.py
-```
+
 
 Никаких дополнительных зависимостей устанавливать не нужно, только стандартная библиотека Python.
 
